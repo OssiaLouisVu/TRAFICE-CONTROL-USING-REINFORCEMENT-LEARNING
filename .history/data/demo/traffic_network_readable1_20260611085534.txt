@@ -1,0 +1,5 @@
+'arterials': {
+    'Hai Ba Trung': <mtldp.meta.TrafficNetwork.Arterial.Arterial object at 0x...>,
+    'Ly Thuong Kiet': <mtldp.meta.TrafficNetwork.Arterial.Arterial object at 0x...>,
+    'Dinh Tien Hoang': <mtldp.meta.TrafficNetwork.Arterial.Arterial object at 0x...>
+}
